@@ -1,0 +1,20 @@
+[
+  {
+    "window": 1,
+    "requests": 1000,
+    "errors": 20,
+    "rate": 0.02,
+    "active": "v2"
+  },
+  {
+    "window": 2,
+    "requests": 1000,
+    "errors": 25,
+    "rate": 0.025,
+    "active": "v2"
+  },
+  {
+    "action": "rollback",
+    "active_bundle": "v1"
+  }
+]

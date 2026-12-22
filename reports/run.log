@@ -1,0 +1,77 @@
+{
+  "seed": 2026,
+  "data_sha256": "15bc3f5d071b6d39d7fb0ade87c0d3248e9bd29a89aa28c4f115a6de77f7372f",
+  "code_sha256": "5999034930578c4c2cd83392f70ea37562bc2f7b32dc86056a366bb7f91489ca",
+  "split": [
+    {
+      "start_s": 0,
+      "end_s": 4752000.000000001,
+      "total": 11001,
+      "mature": 10635,
+      "excluded": 366
+    },
+    {
+      "start_s": 4752000.000000001,
+      "end_s": 5616000.0,
+      "total": 1999,
+      "mature": 1638,
+      "excluded": 361
+    },
+    {
+      "start_s": 5616000.0,
+      "end_s": 6480000.0,
+      "total": 2000,
+      "mature": 1639,
+      "excluded": 361
+    },
+    {
+      "start_s": 6480000.0,
+      "end_s": 7776000.0,
+      "total": 3000,
+      "mature": 2635,
+      "excluded": 365
+    },
+    {
+      "start_s": 7776000.0,
+      "end_s": 8640000,
+      "total": 2000,
+      "mature": 1629,
+      "excluded": 371
+    }
+  ],
+  "validation_mae": {
+    "median": 11.064475529377992,
+    "linear": 2.4415569537708386,
+    "quadratic": 2.4412283403780295
+  },
+  "selected": "quadratic",
+  "test_n": 2635,
+  "test": {
+    "median": {
+      "mae": 11.118130634531711,
+      "under_mae": 5.356783778539393
+    },
+    "linear": {
+      "mae": 2.435755728167532,
+      "under_mae": 1.1501555275384345
+    },
+    "quadratic": {
+      "mae": 2.4356143926443834,
+      "under_mae": 1.15024379477501
+    }
+  },
+  "delta_mae_vs_median": -8.682516241887328,
+  "paired_day_bootstrap_95ci": [
+    -9.05717140693987,
+    -8.31829449745801
+  ],
+  "interval_90": {
+    "radius": 4.837816652932041,
+    "coverage": 0.886527514231499,
+    "width_unclipped": 9.675633305864082
+  },
+  "far_slice": {
+    "n": 496,
+    "mae": 2.4291128057030686
+  }
+}
